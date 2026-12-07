@@ -189,22 +189,6 @@
 | **Bias** (Смещение прогноза) | `Среднее(Прогноз − Факт) / Среднее(Факт) × 100%` | `mean(forecast - actual) / mean(actual) * 100` | Систематическое смещение прогноза. Показывает, завышает или занижает модель прогноз в среднем. Знак важен: «+» — прогноз завышен, «−» — занижен. |
 | **Forecast Accuracy** | `100% − MAPE` (или `100% − WAPE`) | `100 - mape` | Точность прогноза. Удобна для коммуникации бизнесу, но формально это просто «перевёрнутая» ошибка. |
 
-## 5. Типичные алиасы столбцов в датафрейме
 
-Ниже — имена столбцов, которые часто встречаются в данных для расчёта маркетинговых метрик. Конкретные названия могут отличаться, но эти варианты удобно использовать в формулах.
-
-- **Выручка и продажи:** `revenue`, `sales`, `total_sales`, `promo_sales`, `base_sales`, `actual_sales`, `incremental_sales`, `incremental_revenue`
-- **Затраты:** `cost`, `marketing_cost`, `sales_cost`, `promo_cost`, `total_cost`, `cogs`
-- **Прибыль и маржа:** `gross_profit`, `margin`, `incremental_profit`, `profit`
-- **Клики и показы:** `clicks`, `impressions`, `views`, `reach`
-- **Конверсии и лиды:** `conversions`, `leads`, `orders`, `sessions`, `users`, `organic_sessions`, `organic_users`
-- **Клиенты:** `customers`, `new_customers`, `repeat_customers`, `customers_start`, `customers_end`, `churned_customers`
-- **Подписки:** `monthly_subscription_revenue`, `arpu`, `mrr`
-- **Соцсети:** `followers`, `likes`, `comments`, `shares`, `saves`
-- **Email:** `opens`, `delivered`, `sent`, `unsubscribes`, `bounced`
-- **Прогноз и промо:** `forecast`, `actual`, `base_sales`, `promo_base`, `delta_sales`, `delta_promo`, `stockout_skus`, `total_skus`, `shipped_units`, `ordered_units`
-- **Цена и частота:** `price`, `aov`, `purchase_frequency`, `customer_lifetime`, `churn_rate`
-
-> Если в вашем датафрейме другие имена, замените алиасы в формулах на фактические названия столбцов.
 
   
